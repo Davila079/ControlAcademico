@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "291454596684",
+    "project_id": "control-academico-b3850",
+    "storage_bucket": "control-academico-b3850.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:291454596684:android:267f5dd6e2a65245a8a6e9",
+        "android_client_info": {
+          "package_name": "com.example.controlacademico"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrLjzL9gjohTHZXtastCZWLQbI71ZWVzw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
